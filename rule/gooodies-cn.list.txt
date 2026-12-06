@@ -1,0 +1,5 @@
+DOMAIN-SUFFIX,cctv.cn
+DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cntv.cn
+DOMAIN-SUFFIX,citvc.com
+DOMAIN-SUFFIX,yangshipin.cn

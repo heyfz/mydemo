@@ -1,0 +1,2 @@
+DOMAIN-SUFFIX,gooodies.bid
+DOMAIN-SUFFIX,challenges.cloudflare.com
